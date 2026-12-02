@@ -3,7 +3,10 @@
   <img src="assets/hero-light.svg" width="100%" alt="Data is the fuel. I build the engine.">
 </picture>
 
-<!-- Contact badges go here once LinkedIn and email are added -->
+<p>
+  <a href="https://www.linkedin.com/in/ugonna-ugochukwu-okeogu"><img src="https://img.shields.io/badge/Let's_talk-LinkedIn-6e027e?style=for-the-badge&labelColor=1d0122" alt="LinkedIn"></a>
+  <a href="mailto:ugonnadavid@u-spireinnovations.com"><img src="https://img.shields.io/badge/Start_a_conversation-Email-a0edfa?style=for-the-badge&labelColor=1d0122" alt="Email"></a>
+</p>
 
 I'm a Mechanical Engineering graduate (University of Port Harcourt, 2026) who moved into data engineering, and I still think like an engineer.
 
